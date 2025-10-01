@@ -1,0 +1,7 @@
+train: openwebtext-train
+valid: openwebtext-valid
+tokenizer_name_or_path: gpt2
+cache_dir: /scratch/09883/parikshitb52/diffusion/plannerlm/data
+wrap: True
+streaming: False
+block_size: 1024

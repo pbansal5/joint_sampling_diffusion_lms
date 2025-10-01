@@ -1,0 +1,5 @@
+name: entropy_1M_uncond_128
+data_path: /scratch/09883/parikshitb52/diffusion/eagle/uncond/08.18_entropyuncond/generated_samples_with_prompts.json
+data_format: nonlmeval
+max_response_length: 128
+cache_dir: /scratch/09883/parikshitb52/diffusion/eagle/uncond/08.18_entropyuncond/

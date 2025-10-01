@@ -1,0 +1,5 @@
+name: origin_500K_uncond
+data_path: /scratch/09883/parikshitb52/diffusion/eagle/uncond/generation_20250811_171323/generated_samples_with_prompts.json
+data_format: nonlmeval
+max_response_length: 128
+cache_dir: /scratch/09883/parikshitb52/diffusion/eagle/uncond/generation_20250811_171323/

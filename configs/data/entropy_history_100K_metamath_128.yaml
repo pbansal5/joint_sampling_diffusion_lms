@@ -1,0 +1,5 @@
+name: entropy_history_100K_metamath_128
+data_path: /scratch/09883/parikshitb52/diffusion/eagle/uncond/09.11_instruct_entropy_metamath128_100/uncond_generation/tokenized_generated_samples.pt
+data_format: history_based_tokenized
+max_response_length: 128
+cache_dir: /scratch/09883/parikshitb52/diffusion/eagle/uncond/09.11_instruct_entropy_metamath128_100/uncond_generation/

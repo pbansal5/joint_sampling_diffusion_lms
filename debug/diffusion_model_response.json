@@ -1,0 +1,23 @@
+{
+    "id": "chatcmpl-7bbe49a1-7307-43d4-91eb-2e4deef3ce84",
+    "object": "chat.completion",
+    "created": 1754957376,
+    "model": "mercury-coder",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "A diffusion model is a type of generative AI that uses a process called \"diffusion\" to generate text, images, or other data. This process involves gradually adding noise to the input data and then using a neural network to learn how to reverse this process, effectively generating new data that resembles the training data.",
+                "tool_calls": []
+            },
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "prompt_tokens": 9,
+        "completion_tokens": 61,
+        "total_tokens": 70
+    },
+    "warning": null
+}

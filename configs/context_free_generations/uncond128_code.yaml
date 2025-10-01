@@ -1,0 +1,21 @@
+# @package _global_
+
+mode: uncond_gen
+
+base_model: 'Dream-org/Dream-Coder-v0-Base-7B'
+
+sampling:
+  max_new_tokens: 127
+  diffusion_steps: ${.max_new_tokens}
+  add_bos_token: true
+  use_marginals: true
+  mask_eos: true
+  
+lm_eval:
+  output_path: /scratch/09883/parikshitb52/diffusion/eagle/uncond/09.07_code_entropy128_${seed}
+
+uncond_generation:
+  num_samples: 100
+
+loader:
+  batch_size: 4
